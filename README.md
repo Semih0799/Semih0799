@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Semih 👋
 
-<!--
-**Semih0799/Semih0799** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering graduate transitioning into Data Analytics and Data Science.
 
-Here are some ideas to get you started:
+Currently completing an intensive Data Science & AI program and building projects in machine learning, deep learning, data analysis, and AI-powered applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+* Python
+* SQL
+* Pandas
+* Scikit-learn
+* TensorFlow / Keras
+* Data Visualization
+
+## Interests
+
+* Data Analytics
+* Machine Learning
+* Deep Learning
+* AI Applications
+
+Always learning and building new projects.
